@@ -1,14 +1,14 @@
 {
   "syncVersion": "7.6",
-  "ultimaSincronizacionExitosa": "2026-12-06T01:18:06.397207+00:00",
-  "ultimoIntentoRealizado": "2026-12-06T01:18:06.397207+00:00",
+  "ultimaSincronizacionExitosa": "2026-12-06T09:32:37.966974+00:00",
+  "ultimoIntentoRealizado": "2026-12-06T09:32:37.966974+00:00",
   "exitosa": true,
-  "registrosEnPlataforma": 1815,
-  "registrosConfirmados": 1815,
+  "registrosEnPlataforma": 1814,
+  "registrosConfirmados": 1814,
   "registrosPendientesVerificacion": 0,
-  "registrosConMontoReal": 1448,
-  "excluidosPrefiltroIrrelevante": 8569,
-  "excluidosSinDatosReales": 8,
+  "registrosConMontoReal": 1449,
+  "excluidosPrefiltroIrrelevante": 8570,
+  "excluidosSinDatosReales": 10,
   "excluidosSinMatchEmpresa": 0,
   "comprasAgilesAudit": {
     "total": 970,
@@ -21,12 +21,12 @@
       "RECUPERADO_DESDE_COTIZACION": 0,
       "MONTO_NO_ENCONTRADO": 9
     },
-    "montoOriginalSum": 1474024200,
-    "montoFinalSum": 1793716819,
-    "montoRecuperadoSum": 319692619
+    "montoOriginalSum": 1800218821,
+    "montoFinalSum": 1800218821,
+    "montoRecuperadoSum": 0
   },
   "categorias": {
-    "licitaciones": 844,
+    "licitaciones": 843,
     "comprasAgiles": 970,
     "convenioMarco": 0,
     "ordenes_compra": 1,
@@ -34,10 +34,10 @@
   },
   "tiposOficiales": {
     "B2": 3,
-    "LE": 494,
-    "LR": 40,
+    "LE": 490,
+    "LR": 41,
     "L1": 133,
-    "LP": 165,
+    "LP": 167,
     "CO": 16,
     "I2": 1,
     "LS": 3,
@@ -46,12 +46,12 @@
     "COT": 954
   },
   "matchPorEmpresa": {
-    "Aminorte": 1545,
-    "V-MOCCS": 270
+    "Aminorte": 1551,
+    "V-MOCCS": 263
   },
   "cambios": {
     "comparadoContra": "2026-09-20T22:36:00.059287+00:00",
-    "nuevosCount": 1808,
+    "nuevosCount": 1807,
     "modificadosCount": 5,
     "cerradosCount": 1335,
     "nuevos": [
@@ -440,7 +440,7 @@
         "monto": 192000000,
         "empresaMatch": "Aminorte",
         "matchScore": 80,
-        "fechaCierre": "2026-12-07T15:01:00"
+        "fechaCierre": "2026-12-14T15:01:00"
       },
       {
         "codigo": "2409-80-LP26",
@@ -1131,7 +1131,7 @@
       }
     ]
   },
-  "tiempoEjecucionSegundos": 1503.4,
+  "tiempoEjecucionSegundos": 1417.8,
   "errores": [],
   "advertencias": []
 }
