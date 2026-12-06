@@ -1,59 +1,59 @@
 {
   "syncVersion": "7.6",
-  "ultimaSincronizacionExitosa": "2026-12-05T18:29:10.308940+00:00",
-  "ultimoIntentoRealizado": "2026-12-05T18:29:10.308940+00:00",
+  "ultimaSincronizacionExitosa": "2026-12-06T01:18:06.397207+00:00",
+  "ultimoIntentoRealizado": "2026-12-06T01:18:06.397207+00:00",
   "exitosa": true,
-  "registrosEnPlataforma": 1764,
-  "registrosConfirmados": 1764,
+  "registrosEnPlataforma": 1815,
+  "registrosConfirmados": 1815,
   "registrosPendientesVerificacion": 0,
-  "registrosConMontoReal": 1414,
-  "excluidosPrefiltroIrrelevante": 8567,
-  "excluidosSinDatosReales": 56,
+  "registrosConMontoReal": 1448,
+  "excluidosPrefiltroIrrelevante": 8569,
+  "excluidosSinDatosReales": 8,
   "excluidosSinMatchEmpresa": 0,
   "comprasAgilesAudit": {
-    "total": 965,
-    "conMontoValido": 957,
-    "pctValidado": 99.2,
+    "total": 970,
+    "conMontoValido": 961,
+    "pctValidado": 99.1,
     "stats": {
-      "VALIDADO": 957,
+      "VALIDADO": 961,
       "RECUPERADO_DESDE_OC": 0,
       "RECUPERADO_DESDE_ADJUDICACION": 0,
       "RECUPERADO_DESDE_COTIZACION": 0,
-      "MONTO_NO_ENCONTRADO": 8
+      "MONTO_NO_ENCONTRADO": 9
     },
-    "montoOriginalSum": 1107830688,
-    "montoFinalSum": 1765267553,
-    "montoRecuperadoSum": 657436865
+    "montoOriginalSum": 1474024200,
+    "montoFinalSum": 1793716819,
+    "montoRecuperadoSum": 319692619
   },
   "categorias": {
-    "licitaciones": 798,
-    "comprasAgiles": 965,
+    "licitaciones": 844,
+    "comprasAgiles": 970,
     "convenioMarco": 0,
     "ordenes_compra": 1,
     "grandesCompras": 0
   },
   "tiposOficiales": {
     "B2": 3,
-    "LE": 470,
-    "LR": 36,
-    "L1": 124,
-    "LP": 156,
-    "CO": 14,
+    "LE": 494,
+    "LR": 40,
+    "L1": 133,
+    "LP": 165,
+    "CO": 16,
     "I2": 1,
     "LS": 3,
     "E2": 5,
     "O1": 1,
-    "COT": 951
+    "COT": 954
   },
   "matchPorEmpresa": {
-    "Aminorte": 1490,
-    "V-MOCCS": 274
+    "Aminorte": 1545,
+    "V-MOCCS": 270
   },
   "cambios": {
     "comparadoContra": "2026-09-20T22:36:00.059287+00:00",
-    "nuevosCount": 1758,
-    "modificadosCount": 4,
-    "cerradosCount": 1336,
+    "nuevosCount": 1808,
+    "modificadosCount": 5,
+    "cerradosCount": 1335,
     "nuevos": [
       {
         "codigo": "621-1055-LR26",
@@ -182,6 +182,15 @@
         "fechaCierre": "2027-01-15T15:00:00"
       },
       {
+        "codigo": "4988-57-LR26",
+        "titulo": "HABILITACIÓN TECNOLÓGICA DE LA SALA DE MONITOREO DE DIRECCIÓN DE SEGURIDAD PÚBLICA",
+        "organismo": "I MUNICIPALIDAD DE CONCEPCION",
+        "monto": 400000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 70,
+        "fechaCierre": "2026-12-28T15:01:00"
+      },
+      {
         "codigo": "941739-19-LR26",
         "titulo": "SUMINISTRO SERVICIO DE PINTURA U.T.A.",
         "organismo": "UNIVERSIDAD DE TARAPACA",
@@ -281,6 +290,15 @@
         "fechaCierre": "2026-12-21T16:00:00"
       },
       {
+        "codigo": "1017312-20-LP26",
+        "titulo": "SERVICIO DE PRESTACIONES DE LABORATORIO CLÍNICO PARA EL SISTEMA DE SALUD NAVAL EN LA PROVINCIA DE CONCEPCIÓN",
+        "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA",
+        "monto": 270000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-23T16:00:00"
+      },
+      {
         "codigo": "660872-24-LP26",
         "titulo": "Ampliación Oficinas DOM",
         "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
@@ -351,6 +369,15 @@
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2026-12-01T15:01:00"
+      },
+      {
+        "codigo": "1126922-43-LP26",
+        "titulo": "SUMINISTRO DE SERVICIOS DE CONTROL DE PLAGAS PARA ESTABLECIMIENTOS EDUCACIONALES JARDINES INFANTILES Y OFICINAS DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE LLANQUIHUE",
+        "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+        "monto": 208000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-11-16T15:01:00"
       },
       {
         "codigo": "622847-17-LP26",
@@ -567,36 +594,19 @@
         "empresaMatch": "V-MOCCS",
         "matchScore": 60,
         "fechaCierre": "2026-12-28T15:30:00"
-      },
-      {
-        "codigo": "4037-87-LP26",
-        "titulo": "CONTRATACIÓN DE SEGUROS PARA BIENES MUEBLES E INMUEBLES DE LA PROPIEDAD MUNICIPAL.",
-        "organismo": "I MUNICIPALIDAD DE FRESIA",
-        "monto": 150000000,
-        "empresaMatch": "V-MOCCS",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-10T14:15:00"
-      },
-      {
-        "codigo": "4291-72-LP26",
-        "titulo": "AMPLIACIÓN DE OFICINAS DE LA UEI",
-        "organismo": "UNIVERSIDAD DE ANTOFAGASTA",
-        "monto": 148000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-18T15:00:00"
-      },
-      {
-        "codigo": "3920-29-LP26",
-        "titulo": "Reposición reparación mobiliario urbano Villarrica",
-        "organismo": "I MUNICIPALIDAD DE VILLARRICA",
-        "monto": 145276642,
-        "empresaMatch": "V-MOCCS",
-        "matchScore": 60,
-        "fechaCierre": "2026-11-30T15:10:00"
       }
     ],
     "modificados": [
+      {
+        "codigo": "1549-87-LP26",
+        "titulo": "INSUMOS DENTALES ADITAMENTOS DE SOBREDENTADURA",
+        "organismo": "SERVICIO DE SALUD METROPOLITANA NORTE HOSPITAL SAN JOSE",
+        "estadoAnterior": "Publicada",
+        "estadoNuevo": "Adjudicada",
+        "montoAnterior": 127731093,
+        "montoNuevo": 127731093,
+        "empresaMatch": "Aminorte"
+      },
       {
         "codigo": "2770-136-LE26",
         "titulo": "SERVICIO DE LIMPIEZA DE CÁMARA DESENGRASADORAS MERCADO MUNICIPAL",
@@ -1121,7 +1131,7 @@
       }
     ]
   },
-  "tiempoEjecucionSegundos": 1510.9,
+  "tiempoEjecucionSegundos": 1503.4,
   "errores": [],
   "advertencias": []
 }
