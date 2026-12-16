@@ -1,63 +1,81 @@
 {
   "syncVersion": "7.6",
-  "ultimaSincronizacionExitosa": "2026-12-15T13:30:24.449620+00:00",
-  "ultimoIntentoRealizado": "2026-12-15T13:30:24.449620+00:00",
+  "ultimaSincronizacionExitosa": "2026-12-16T18:28:19.001175+00:00",
+  "ultimoIntentoRealizado": "2026-12-16T18:28:19.001175+00:00",
   "exitosa": true,
-  "registrosEnPlataforma": 916,
-  "registrosConfirmados": 916,
+  "registrosEnPlataforma": 1098,
+  "registrosConfirmados": 1098,
   "registrosPendientesVerificacion": 0,
-  "registrosConMontoReal": 827,
-  "excluidosPrefiltroIrrelevante": 5269,
-  "excluidosSinDatosReales": 317,
+  "registrosConMontoReal": 992,
+  "excluidosPrefiltroIrrelevante": 7466,
+  "excluidosSinDatosReales": 502,
   "excluidosSinMatchEmpresa": 0,
   "comprasAgilesAudit": {
-    "total": 758,
-    "conMontoValido": 752,
+    "total": 899,
+    "conMontoValido": 892,
     "pctValidado": 99.2,
     "stats": {
-      "VALIDADO": 752,
+      "VALIDADO": 892,
       "RECUPERADO_DESDE_OC": 0,
       "RECUPERADO_DESDE_ADJUDICACION": 0,
       "RECUPERADO_DESDE_COTIZACION": 0,
-      "MONTO_NO_ENCONTRADO": 6
+      "MONTO_NO_ENCONTRADO": 7
     },
-    "montoOriginalSum": 537200,
-    "montoFinalSum": 1287684046,
-    "montoRecuperadoSum": 1287146846
+    "montoOriginalSum": 5537200,
+    "montoFinalSum": 1652140574,
+    "montoRecuperadoSum": 1646603374
   },
   "categorias": {
-    "licitaciones": 158,
-    "comprasAgiles": 758,
+    "licitaciones": 199,
+    "comprasAgiles": 899,
     "convenioMarco": 0,
     "ordenes_compra": 0,
     "grandesCompras": 0
   },
   "tiposOficiales": {
-    "LE": 81,
-    "LP": 43,
-    "CO": 7,
-    "LR": 16,
-    "L1": 15,
+    "LE": 105,
+    "LR": 18,
+    "LP": 52,
+    "CO": 8,
+    "L1": 21,
     "I2": 1,
     "B2": 1,
     "LS": 1,
-    "COT": 751
+    "COT": 891
   },
   "matchPorEmpresa": {
-    "Aminorte": 763,
-    "V-MOCCS": 153
+    "Aminorte": 930,
+    "V-MOCCS": 168
   },
   "cambios": {
     "comparadoContra": "2026-09-20T22:36:00.059287+00:00",
-    "nuevosCount": 915,
+    "nuevosCount": 1097,
     "modificadosCount": 0,
     "cerradosCount": 1341,
     "nuevos": [
+      {
+        "codigo": "3735-21-LR26",
+        "titulo": "REPOSICIÓN ÁREA TÉCNICA PROFESIONAL LICEO POLITÉCNICO HÉROES DE LA CONCEPCIÓN LAJA",
+        "organismo": "I MUNICIPALIDAD DE LAJA",
+        "monto": 4519317253,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-02-15T15:00:00"
+      },
       {
         "codigo": "2345-202-LR26",
         "titulo": "Adquisición Instalación y Configuración de Cámaras e Infraestructura de Videovigilancia",
         "organismo": "I MUNICIPALIDAD DE LAS CONDES",
         "monto": 1589000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-01-04T15:01:00"
+      },
+      {
+        "codigo": "1028897-49-LR26",
+        "titulo": "SERVICIO DE TRANSPORTE ESCOLAR SLEPCA 2027-2028",
+        "organismo": "SERVICIO LOCAL DE EDUCACION COSTA ARAUCANIA",
+        "monto": 1515255880,
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2027-01-04T15:01:00"
@@ -171,6 +189,24 @@
         "fechaCierre": "2026-12-23T17:30:00"
       },
       {
+        "codigo": "1973-124-LP26",
+        "titulo": "SERVICIO DE ARRIENDO Y MANTENCIÓN DE IMPRESORAS",
+        "organismo": "CENTRO DE REFERENCIA DE SALUD DE PENALOLEN CORDILLERA ORIENTE",
+        "monto": 250000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 70,
+        "fechaCierre": "2026-12-17T17:30:00"
+      },
+      {
+        "codigo": "2770-191-LP26",
+        "titulo": "SUMINISTROS DE ARTÍCULOS DE ESCRITORIO POR 24 MESES PARA LA ILUSTRE MUNICIPALIDAD DE MAIPÚ",
+        "organismo": "I MUNICIPALIDAD DE MAIPU",
+        "monto": 240000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 98,
+        "fechaCierre": "2027-01-07T15:00:00"
+      },
+      {
         "codigo": "2563-43-LP26",
         "titulo": "Adquisición de cámaras IA y radares de seguridad",
         "organismo": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
@@ -207,6 +243,15 @@
         "fechaCierre": "2026-12-28T15:01:00"
       },
       {
+        "codigo": "4619-3-LP26",
+        "titulo": "SERVICIO DE ASEO OFICINAS DRT COQUIMBO",
+        "organismo": "DIRECCION DEL TRABAJO",
+        "monto": 160000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-30T14:00:00"
+      },
+      {
         "codigo": "1950-69-LP26",
         "titulo": "servicio de Registro y monitoreo de garantias Ges ",
         "organismo": "SERVICIO SALUD ARAUCANIA SUR HOSPITAL PITRUFQUEN",
@@ -232,6 +277,15 @@
         "empresaMatch": "V-MOCCS",
         "matchScore": 60,
         "fechaCierre": "2026-12-21T15:00:00"
+      },
+      {
+        "codigo": "2268-37-LP26",
+        "titulo": "SERVICIO DE MIGRACIÓN Y SUSCRIPCIÓN DE CUENTAS OFIMÁTICAS",
+        "organismo": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIO DE SALUD",
+        "monto": 130000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-01-04T16:00:00"
       },
       {
         "codigo": "2069-218-B226",
@@ -268,6 +322,15 @@
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2026-12-18T15:30:00"
+      },
+      {
+        "codigo": "4803-31-LP26",
+        "titulo": "ADQUISICIÓN E IMPLEMENTACIÓN SISTEMA UPS TABLEROS",
+        "organismo": "SENADO DE LA REPUBLICA",
+        "monto": 80000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-29T16:00:00"
       },
       {
         "codigo": "3798-25-LP26",
@@ -333,15 +396,6 @@
         "fechaCierre": "2026-12-23T15:00:00"
       },
       {
-        "codigo": "4055-112-LE26",
-        "titulo": "ADQUISICIÓN DE FOCOS LED PARA REPOSICION EN ESTADI",
-        "organismo": "I MUNICIPALIDAD DE YUMBEL",
-        "monto": 60000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 70,
-        "fechaCierre": "2026-12-15T15:30:00"
-      },
-      {
         "codigo": "45-63-LE26",
         "titulo": "SERVICIOS GENERALES DE MANTENCIÓN PREVENTIVA Y CORRECTIVA DE EQUIPAMIENTO DE AIRE DE PRECISIÓN TABLEROS ELÉCTRICOS Y SISTEMA DE ALIMENTACIÓN ELÉCTRICA ININTERRUMPIDA DE PODER UPS Y TABLERO BY PASS PARA ÁREA DE DATA CENTER DE SENCE",
         "organismo": "SERVICIO NACIONAL DE CAPACITACION Y EMPLEO",
@@ -387,6 +441,15 @@
         "fechaCierre": "2026-12-21T15:00:00"
       },
       {
+        "codigo": "1019-137-LE26",
+        "titulo": "ASESORÍA MONITOREO GLACIAR JUNCAL NORTE 2026-2027",
+        "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+        "monto": 46406000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-16T17:44:00"
+      },
+      {
         "codigo": "3347-10-LE26",
         "titulo": "Arriendo de impresoras y escáneres 2027",
         "organismo": "DIVISION LOGISTICA DEL EJERCITO",
@@ -394,6 +457,15 @@
         "empresaMatch": "Aminorte",
         "matchScore": 98,
         "fechaCierre": "2026-12-23T15:00:00"
+      },
+      {
+        "codigo": "2793-168-LE26",
+        "titulo": "ARRIENDO OFICINAS MÓVILES CAMPAÑA DE APOYO EN LA GESTIÓN Y ATENCIÓN DE PERMISOS DE CIRCULACIÓN MARZO 2027",
+        "organismo": "Municipalidad de Huechuraba",
+        "monto": 40000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-28T15:01:00"
       },
       {
         "codigo": "3568-45-LE26",
@@ -414,6 +486,15 @@
         "fechaCierre": "2026-12-17T15:00:00"
       },
       {
+        "codigo": "2410-144-LE26",
+        "titulo": "ADQUISICIÓN DE MATERIALES DE OFICINA.",
+        "organismo": "I MUNICIPALIDAD DE LOS ANGELES",
+        "monto": 31607100,
+        "empresaMatch": "Aminorte",
+        "matchScore": 70,
+        "fechaCierre": "2026-12-29T12:00:00"
+      },
+      {
         "codigo": "2770-189-LE26",
         "titulo": "ARRIENDO DE CONTENEDORES HABILITADOS COMO OFICINA PARA LA CAMPAÑA DE RENOVACIÓN DE PERMISOS DE CIRCULACIÓN 2027",
         "organismo": "I MUNICIPALIDAD DE MAIPU",
@@ -423,13 +504,13 @@
         "fechaCierre": "2026-12-28T16:00:00"
       },
       {
-        "codigo": "4134-57-LE26",
-        "titulo": "SUMINISTRO DE IMPRESION Y FOTOCOPIADO",
-        "organismo": "ILUSTRE MUNICIPALIDAD  DE SAGRADA FAMILIA",
-        "monto": 31000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 80,
-        "fechaCierre": "2026-12-15T15:00:00"
+        "codigo": "2902-21-LE26",
+        "titulo": "“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.",
+        "organismo": "I MUNICIPALIDAD DE HUALAIHUE",
+        "monto": 30000000,
+        "empresaMatch": "V-MOCCS",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-24T11:30:00"
       },
       {
         "codigo": "2730-142-LE26",
@@ -439,6 +520,15 @@
         "empresaMatch": "V-MOCCS",
         "matchScore": 60,
         "fechaCierre": "2026-12-16T15:00:00"
+      },
+      {
+        "codigo": "2627-23-LE26",
+        "titulo": "ADQUISICION E INSTALACION CAMARAS TELEVIGILANCIA",
+        "organismo": "I MUNICIPALIDAD DE PUTAENDO",
+        "monto": 28000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 70,
+        "fechaCierre": "2026-12-28T16:00:00"
       },
       {
         "codigo": "2282-140-LE26",
@@ -457,6 +547,24 @@
         "empresaMatch": "Aminorte",
         "matchScore": 70,
         "fechaCierre": "2026-12-28T15:01:00"
+      },
+      {
+        "codigo": "4047-23-LE26",
+        "titulo": "CENA FIN DE AÑO ESTABLECIMIENTOS EDUCACION IPC",
+        "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA",
+        "monto": 20880000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-16T15:35:00"
+      },
+      {
+        "codigo": "1593-36-LE26",
+        "titulo": "Monitoreo Integral de Alarmas para las Oficinas Regionales de la Superintendencia de Servicios Sanitarios",
+        "organismo": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
+        "monto": 20400000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 70,
+        "fechaCierre": "2027-01-04T15:01:00"
       },
       {
         "codigo": "1147293-36-LE26",
@@ -484,114 +592,6 @@
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2026-12-21T15:10:00"
-      },
-      {
-        "codigo": "2410-129-LE26",
-        "titulo": "Adquisición de cintas marcadoras de instrumental quirúrgico",
-        "organismo": "I MUNICIPALIDAD DE LOS ANGELES",
-        "monto": 19800000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-28T16:00:00"
-      },
-      {
-        "codigo": "2078-54-LE26",
-        "titulo": "Servicio de Aseo Oficinas de la Delegación y de la Compín Arauco de la SEREMI de Salud Concepción SC15",
-        "organismo": "SUBSECRETARIA DE SALUD PUBLICA",
-        "monto": 18549144,
-        "empresaMatch": "Aminorte",
-        "matchScore": 70,
-        "fechaCierre": "2026-12-23T16:00:00"
-      },
-      {
-        "codigo": "1375758-9-LE26",
-        "titulo": "MANTENCION Y REPARACIÓN DE AIRE ACONDICIONADO",
-        "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTIAGO CENTRO",
-        "monto": 18000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-17T16:30:00"
-      },
-      {
-        "codigo": "1233833-21-LE26",
-        "titulo": "SERVICIO DE CLIMATIZACIÓN PARA EL FESTIVAL QUILICURA TEATRO JUAN RADRIGÁN 2027",
-        "organismo": "CORPORACION CULTURAL SOCIAL Y DEPORTIVA MUNICIPAL DE QUILICURA",
-        "monto": 17500000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-21T15:01:00"
-      },
-      {
-        "codigo": "2408-276-LE26",
-        "titulo": "SERVICIO DE ARRIENDO Y MONITOREO DE GPS",
-        "organismo": "I MUNICIPALIDAD DE LOS ANGELES",
-        "monto": 15000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-16T09:00:00"
-      },
-      {
-        "codigo": "1355-6-LE26",
-        "titulo": "SERVICIOS DE REPARACIONES DE OFICINA ALTO HOSPICIO",
-        "organismo": "SERVICIO DE REGISTRO CIVIL E IDENTIFICACION",
-        "monto": 14658803,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-15T15:30:00"
-      },
-      {
-        "codigo": "1510-25-LE26",
-        "titulo": "Cámaras de vigilancia para CF Icalma",
-        "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE MALLECO",
-        "monto": 14000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-16T15:01:00"
-      },
-      {
-        "codigo": "1510-26-LE26",
-        "titulo": "Cámaras de vigilancia para CF Liucura",
-        "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE MALLECO",
-        "monto": 14000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-16T15:01:00"
-      },
-      {
-        "codigo": "1057390-81-LE26",
-        "titulo": "ADQ. INSUMOS DE IMPRESIÓN PARA DPTO UNIDAD DISEÑO Y EJECUCIÓN DE OBRA",
-        "organismo": "SERVICIO DE SALUD ARAUCANIA NORTE",
-        "monto": 12782380,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-21T15:00:00"
-      },
-      {
-        "codigo": "2322-123-LE26",
-        "titulo": "INSTALACIÓN ELECTRICA EN BODEGA MUNICIPAL  POLIDEPORTIVO Y OFICINA GOBERNACIÓN VALLENAR ",
-        "organismo": "I MUNICIPALIDAD DE VALLENAR",
-        "monto": 12300000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-21T15:30:00"
-      },
-      {
-        "codigo": "1437-32-LE26",
-        "titulo": "ADQUISICIÓN DE UN KIT VIAL PARA PINTURA TERMOPLÁSTICA",
-        "organismo": "I MUNICIPALIDAD DE LLANQUIHUE",
-        "monto": 12000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-18T15:00:00"
-      },
-      {
-        "codigo": "2766-161-LE26",
-        "titulo": "SUMINISTRO E INSTALACIÓN DE MUEBLES A MEDIDA",
-        "organismo": "I MUNICIPALIDAD DE LA CISTERNA",
-        "monto": 9515000,
-        "empresaMatch": "V-MOCCS",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-15T15:08:00"
       }
     ],
     "modificados": [],
@@ -1078,7 +1078,7 @@
       }
     ]
   },
-  "tiempoEjecucionSegundos": 1904.7,
+  "tiempoEjecucionSegundos": 1966.8,
   "errores": [],
   "advertencias": []
 }
