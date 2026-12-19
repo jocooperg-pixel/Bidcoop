@@ -1,57 +1,57 @@
 {
   "syncVersion": "7.6",
-  "ultimaSincronizacionExitosa": "2026-12-17T20:04:32.793558+00:00",
-  "ultimoIntentoRealizado": "2026-12-17T20:04:32.793558+00:00",
+  "ultimaSincronizacionExitosa": "2026-12-19T07:06:05.631155+00:00",
+  "ultimoIntentoRealizado": "2026-12-19T07:06:05.631155+00:00",
   "exitosa": true,
-  "registrosEnPlataforma": 1443,
-  "registrosConfirmados": 1443,
+  "registrosEnPlataforma": 1418,
+  "registrosConfirmados": 1418,
   "registrosPendientesVerificacion": 0,
-  "registrosConMontoReal": 1193,
-  "excluidosPrefiltroIrrelevante": 7561,
-  "excluidosSinDatosReales": 211,
+  "registrosConMontoReal": 1175,
+  "excluidosPrefiltroIrrelevante": 7652,
+  "excluidosSinDatosReales": 252,
   "excluidosSinMatchEmpresa": 0,
   "comprasAgilesAudit": {
-    "total": 930,
-    "conMontoValido": 917,
-    "pctValidado": 98.6,
+    "total": 929,
+    "conMontoValido": 918,
+    "pctValidado": 98.8,
     "stats": {
-      "VALIDADO": 917,
+      "VALIDADO": 918,
       "RECUPERADO_DESDE_OC": 0,
       "RECUPERADO_DESDE_ADJUDICACION": 0,
       "RECUPERADO_DESDE_COTIZACION": 0,
-      "MONTO_NO_ENCONTRADO": 13
+      "MONTO_NO_ENCONTRADO": 11
     },
-    "montoOriginalSum": 84088434,
-    "montoFinalSum": 1838284679,
-    "montoRecuperadoSum": 1754196245
+    "montoOriginalSum": 112898516,
+    "montoFinalSum": 1814020523,
+    "montoRecuperadoSum": 1701122007
   },
   "categorias": {
-    "licitaciones": 512,
-    "comprasAgiles": 930,
+    "licitaciones": 488,
+    "comprasAgiles": 929,
     "convenioMarco": 0,
     "ordenes_compra": 1,
     "grandesCompras": 0
   },
   "tiposOficiales": {
-    "LE": 297,
-    "LR": 28,
-    "LP": 112,
+    "LE": 284,
+    "LR": 33,
+    "LP": 102,
     "CO": 18,
-    "L1": 68,
+    "L1": 62,
     "B2": 2,
     "LS": 3,
     "O1": 1,
     "I2": 1,
     "E2": 1,
-    "COT": 912
+    "COT": 911
   },
   "matchPorEmpresa": {
-    "Aminorte": 1232,
-    "V-MOCCS": 211
+    "Aminorte": 1208,
+    "V-MOCCS": 210
   },
   "cambios": {
     "comparadoContra": "2026-09-20T22:36:00.059287+00:00",
-    "nuevosCount": 1435,
+    "nuevosCount": 1410,
     "modificadosCount": 6,
     "cerradosCount": 1334,
     "nuevos": [
@@ -92,6 +92,15 @@
         "fechaCierre": "2027-01-04T15:01:00"
       },
       {
+        "codigo": "621-1210-LR26",
+        "titulo": "ACIDO URSODEOXICOLICO 500MG CPCMCM REC 1000023382",
+        "organismo": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIO DE SALUD",
+        "monto": 1202754996,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-01-19T16:00:00"
+      },
+      {
         "codigo": "1057472-159-LR26",
         "titulo": "ARRIENDO DE IMPRESORAS",
         "organismo": "HOSPITAL CLINICO METROPOLITANO EL CARMEN DOCTOR LUIS VALENTIN FERRADA",
@@ -110,6 +119,15 @@
         "fechaCierre": "2027-01-04T15:01:00"
       },
       {
+        "codigo": "1560571-3-LR26",
+        "titulo": "SERVICIO DE ARRIENDO DE EQUIPOS DE IMPRESIÓN FOTOCOPIADO Y DIGITALIZACIÓN SLEP LA QUEBRADA",
+        "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LA QUEBRADA",
+        "monto": 694999960,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-21T15:01:00"
+      },
+      {
         "codigo": "1561228-7-LR26",
         "titulo": "Arriendo multifuncionales impresión SLEP ANF 2027",
         "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA ANTOFAGASTA",
@@ -119,15 +137,6 @@
         "fechaCierre": "2026-12-28T15:01:00"
       },
       {
-        "codigo": "520149-48-LR26",
-        "titulo": "CEA-PC 6740 - Transporte de visitas oficiales",
-        "organismo": "SUBSECRETARIA DE RELACIONES EXTERIORES",
-        "monto": 650000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-11-24T11:00:00"
-      },
-      {
         "codigo": "1057539-178-LR26",
         "titulo": "SERVIDORES HIS Y BD HOSPITAL DE PUERTO MONTT",
         "organismo": "HOSPITAL PUERTO MONTT SERVICIO DE SALUD DEL RELONCAVI",
@@ -135,15 +144,6 @@
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2027-01-07T15:01:00"
-      },
-      {
-        "codigo": "3738-27-LR26",
-        "titulo": "REPOS. CARPETA CANCHA FUTBOL SENIOR P. CALLEJAS",
-        "organismo": "I MUNICIPALIDAD DE HUASCO",
-        "monto": 523991000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-11T15:00:00"
       },
       {
         "codigo": "1057536-166-LR26",
@@ -191,6 +191,15 @@
         "fechaCierre": "2027-02-09T16:00:00"
       },
       {
+        "codigo": "1057509-485-LR26",
+        "titulo": "“SERVICIO DE OPERACIÓN CONTROL Y TRABAJOS MENORES DEL SISTEMA DE REFRIGERACIÓN Y CLIMATIZACIÓN INDUSTRIAL” brd",
+        "organismo": "HOSPITAL CLINICO HERMINDA MARTIN",
+        "monto": 380000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-01-18T15:00:00"
+      },
+      {
         "codigo": "5358-16-LR26",
         "titulo": "SUMINISTRO DE SERVICIOS ESPECIALIZADOS DE INFRAESTRUCTURA ELÉCTRICA CORRIENTES DÉBILES CLIMATIZACIÓN Y RESPALDO ENERGÉTICO UTA SEDE IQUIQUE",
         "organismo": "UNIVERSIDAD DE TARAPACA",
@@ -207,15 +216,6 @@
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2026-12-28T15:30:00"
-      },
-      {
-        "codigo": "4575-17-LP26",
-        "titulo": "SERVICIO DE RECEPCIÓN DE RSD COMUNA DE PINTO",
-        "organismo": "I MUNICIPALIDAD DE PINTO",
-        "monto": 350000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-17T15:00:00"
       },
       {
         "codigo": "2704-100-LP26",
@@ -254,6 +254,15 @@
         "fechaCierre": "2026-12-21T16:00:00"
       },
       {
+        "codigo": "896-17-LP26",
+        "titulo": "AMPLIACIÓN RED DE MONITOREO AGUAS SUBT II 2027",
+        "organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+        "monto": 300000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-01-18T15:21:00"
+      },
+      {
         "codigo": "1436733-35-LP26",
         "titulo": "CONTRATO DE SUMINISTRO DE ARTÍCULOS DE ESCRITORIO - 2DO LLAMADO",
         "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
@@ -281,15 +290,6 @@
         "fechaCierre": "2026-12-23T17:30:00"
       },
       {
-        "codigo": "1973-124-LP26",
-        "titulo": "SERVICIO DE ARRIENDO Y MANTENCIÓN DE IMPRESORAS",
-        "organismo": "CENTRO DE REFERENCIA DE SALUD DE PENALOLEN CORDILLERA ORIENTE",
-        "monto": 250000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 70,
-        "fechaCierre": "2026-12-17T17:30:00"
-      },
-      {
         "codigo": "2770-191-LP26",
         "titulo": "SUMINISTROS DE ARTÍCULOS DE ESCRITORIO POR 24 MESES PARA LA ILUSTRE MUNICIPALIDAD DE MAIPÚ",
         "organismo": "I MUNICIPALIDAD DE MAIPU",
@@ -308,31 +308,13 @@
         "fechaCierre": "2027-01-05T19:00:00"
       },
       {
-        "codigo": "889473-88-LP26",
-        "titulo": "SC- 9952 Adquisición de Servidores IA - URO25991",
-        "organismo": "UNIVERSIDAD DE O'HIGGINS",
-        "monto": 220000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-29T15:00:00"
-      },
-      {
-        "codigo": "885-98-LP26",
-        "titulo": "Adquisición de servidores destinados a la actualización de plataforma de búsqueda e indexación para la Contraloría General de la República",
+        "codigo": "885-108-LP26",
+        "titulo": "Renovación de suscripciones Licencias Cloudera",
         "organismo": "CONTRALORIA GENERAL DE LA REPUBLICA",
-        "monto": 220000000,
+        "monto": 218000000,
         "empresaMatch": "Aminorte",
         "matchScore": 60,
-        "fechaCierre": "2026-11-11T16:00:00"
-      },
-      {
-        "codigo": "4624-9-LP26",
-        "titulo": "SERVICIO DE ASEO OFICINAS DRT ARAUCANIA",
-        "organismo": "DIRECCION DEL TRABAJO",
-        "monto": 201000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-14T15:00:00"
+        "fechaCierre": "2026-11-17T16:00:00"
       },
       {
         "codigo": "886954-322-LP26",
@@ -353,6 +335,15 @@
         "fechaCierre": "2026-12-21T15:01:00"
       },
       {
+        "codigo": "2409-80-LP26",
+        "titulo": "SERVICIOS DE ARRIENDO DE FOTOCOPIADORAS PARA ESTABLECIMIENTOS MUNICIPALES",
+        "organismo": "I MUNICIPALIDAD DE LOS ANGELES",
+        "monto": 187239000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 80,
+        "fechaCierre": "2026-12-24T11:30:00"
+      },
+      {
         "codigo": "2409-102-LP26",
         "titulo": "MEJORAMIENTO DE SISTEMA DE CLIMATIZACIÓN PARA ESTABLECIMIENTOS EDUCACIONALES",
         "organismo": "I MUNICIPALIDAD DE LOS ANGELES",
@@ -369,6 +360,24 @@
         "empresaMatch": "Aminorte",
         "matchScore": 70,
         "fechaCierre": "2026-12-17T17:00:00"
+      },
+      {
+        "codigo": "3649-35-LP26",
+        "titulo": "CONSTRUCCIÓN OFICINA JUZGADO POLICÍA LOCAL COMUNA DE QUILLECO",
+        "organismo": "I MUNICIPALIDAD DE QUILLECO",
+        "monto": 180000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2027-01-14T15:00:00"
+      },
+      {
+        "codigo": "948354-180-LP26",
+        "titulo": "CONTRATACIÓN DEL SERVICIO DE LIMPIEZA DE CÁMARAS DE ALCANTARILLADO DEL HOSPITAL DIPRECA ",
+        "organismo": "FONDO HOSPITAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE",
+        "monto": 180000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-21T16:00:00"
       },
       {
         "codigo": "870-16-LP26",
@@ -389,13 +398,13 @@
         "fechaCierre": "2026-12-18T15:30:00"
       },
       {
-        "codigo": "2098-192-LP26",
-        "titulo": "ARRIENDO DE COMPUTADORES POR UN PERIODO DE 36 MESES SOL.COM. N°26 HRAV ",
-        "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-        "monto": 161935200,
-        "empresaMatch": "Aminorte",
-        "matchScore": 80,
-        "fechaCierre": "2026-12-11T11:15:00"
+        "codigo": "4371-58-LP26",
+        "titulo": "Seguros Generales Bienes Inmuebles y Vehículos",
+        "organismo": "I MUNICIPALIDAD DE SAN VICENTE",
+        "monto": 168000000,
+        "empresaMatch": "V-MOCCS",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-28T15:30:00"
       },
       {
         "codigo": "1501729-18-LP26",
@@ -416,15 +425,6 @@
         "fechaCierre": "2026-12-30T14:00:00"
       },
       {
-        "codigo": "1950-69-LP26",
-        "titulo": "servicio de Registro y monitoreo de garantias Ges ",
-        "organismo": "SERVICIO SALUD ARAUCANIA SUR HOSPITAL PITRUFQUEN",
-        "monto": 155000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-17T15:30:00"
-      },
-      {
         "codigo": "660872-43-LP26",
         "titulo": "CONSERVACIÓN JUEGOS Y MOBILIARIO URBANO EN PLAZAS",
         "organismo": "I MUNICIPALIDAD DE PUERTO VARAS",
@@ -432,6 +432,15 @@
         "empresaMatch": "V-MOCCS",
         "matchScore": 60,
         "fechaCierre": "2026-12-28T15:30:00"
+      },
+      {
+        "codigo": "542429-13-LP26",
+        "titulo": "Provisión de equipos servidores",
+        "organismo": "UNIDAD ADMINISTRADORA DE LOS TRIBUNALES TRIBUTARIOS Y ADUANEROS",
+        "monto": 154000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-07T15:30:00"
       },
       {
         "codigo": "885-116-LP26",
@@ -452,22 +461,13 @@
         "fechaCierre": "2026-12-18T15:00:00"
       },
       {
-        "codigo": "4642-103-LP26",
-        "titulo": "CONTRATACIÓN DEL SERVICIO DE MANTENCIÓN CORRECTIVA Y PREVENTIVA DE VENTILADOR MECÁNICO ECÓGRAFO Y CENTRAL DE MONITOREO DE DISTINTAS UNIDADES DEL HOSPITAL DE CARABINEROS POR UN PERIODO DE 24 MESES CON SUMINISTRO DE REPUESTOS.",
-        "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS",
-        "monto": 140000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 80,
-        "fechaCierre": "2026-11-25T16:00:00"
-      },
-      {
-        "codigo": "2332-135-LP26",
-        "titulo": "MEJORAMIENTO DE INTERIOR PARA HABILITACION DE OFICINAS ADMINISTRATIVAS EN COMODATO PARA USO DE SALUD MUNICIPAL EN DEPENDENCIAS DEL EX HOSPITAL DE PUERTO MONTT",
-        "organismo": "I MUNICIPALIDAD DE PUERTO MONTT",
-        "monto": 133764132,
+        "codigo": "1057495-29-LP26",
+        "titulo": "PCR: PNEUMOCYSTIS JIROVECI Y HERPES-VARICELLA HDLC",
+        "organismo": "SERVICIO DE SALUD SUR HOSPITAL LUCIO CORDOVA",
+        "monto": 142994779,
         "empresaMatch": "Aminorte",
         "matchScore": 60,
-        "fechaCierre": "2026-12-18T16:00:00"
+        "fechaCierre": "2026-12-14T16:00:00"
       },
       {
         "codigo": "2760-164-LP26",
@@ -497,15 +497,6 @@
         "fechaCierre": "2026-12-18T12:06:00"
       },
       {
-        "codigo": "2268-37-LP26",
-        "titulo": "SERVICIO DE MIGRACIÓN Y SUSCRIPCIÓN DE CUENTAS OFIMÁTICAS",
-        "organismo": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIO DE SALUD",
-        "monto": 130000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2027-01-04T16:00:00"
-      },
-      {
         "codigo": "2069-218-B226",
         "titulo": "MFA ARRIENDO EQUIPO DE CLIMATIZACIÓN ROOFTOP",
         "organismo": "SERVICIO DE SALUD METROPOLITANO SUR HOSP",
@@ -513,15 +504,6 @@
         "empresaMatch": "Aminorte",
         "matchScore": 60,
         "fechaCierre": "2027-01-04T16:00:00"
-      },
-      {
-        "codigo": "520149-54-LP26",
-        "titulo": "Transporte de pasajeros-PC 6831-DESERVI-mvg",
-        "organismo": "SUBSECRETARIA DE RELACIONES EXTERIORES",
-        "monto": 125000000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-01T11:00:00"
       },
       {
         "codigo": "558836-7-LP26",
@@ -551,15 +533,6 @@
         "fechaCierre": "2026-12-28T15:01:00"
       },
       {
-        "codigo": "548874-97-LP26",
-        "titulo": "Servicio de Suministro de Pinturas para los inmuebles edificios y oficinas del Instituto de Previsión Social en la Región Metropolitana",
-        "organismo": "INSTITUTO DE PREVISION SOCIAL",
-        "monto": 114620000,
-        "empresaMatch": "Aminorte",
-        "matchScore": 70,
-        "fechaCierre": "2026-12-11T15:30:00"
-      },
-      {
         "codigo": "598-40-LP26",
         "titulo": "Plataforma y Soporte Ciberseguridad para DIPRECA",
         "organismo": "DIRECCION PREVISION DE CARABINEROS DE CHILE",
@@ -569,22 +542,22 @@
         "fechaCierre": "2027-01-08T15:30:00"
       },
       {
-        "codigo": "2098-201-LP26",
-        "titulo": "REPOSICION PISO VINILICO Y PINTURA DE MUROS Y CIELOS PABELLONES",
+        "codigo": "2098-84-LP26",
+        "titulo": "CONVENIO MANTENCIÓN MONITORES MULTIPARÁMETROS HRAV",
         "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
-        "monto": 106124200,
-        "empresaMatch": "Aminorte",
-        "matchScore": 60,
-        "fechaCierre": "2026-12-16T11:01:00"
-      },
-      {
-        "codigo": "1057931-29-LP26",
-        "titulo": "Computadores para Cesfam Talcahuano Sur",
-        "organismo": "DIRECCION SERVICIO DE SALUD TALCAHUANO",
-        "monto": 102600000,
+        "monto": 104720000,
         "empresaMatch": "Aminorte",
         "matchScore": 70,
-        "fechaCierre": "2026-12-10T17:00:00"
+        "fechaCierre": "2026-05-22T17:00:00"
+      },
+      {
+        "codigo": "520149-55-LP26",
+        "titulo": "Control Centralizado-DINFRA-PC N°7041-MVG",
+        "organismo": "SUBSECRETARIA DE RELACIONES EXTERIORES",
+        "monto": 100000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 70,
+        "fechaCierre": "2027-01-13T11:00:00"
       },
       {
         "codigo": "4374-20-LP26",
@@ -594,19 +567,36 @@
         "empresaMatch": "Aminorte",
         "matchScore": 70,
         "fechaCierre": "2026-12-16T15:05:00"
+      },
+      {
+        "codigo": "1028897-52-LP26",
+        "titulo": "Adquisición de Leña picada y trozada para Establecimientos Educacionales Jardines Infantiles y Oficinas del Servicio Local de Educación Pública Costa Araucanía año 2027",
+        "organismo": "SERVICIO LOCAL DE EDUCACION COSTA ARAUCANIA",
+        "monto": 90630000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-29T15:01:00"
+      },
+      {
+        "codigo": "2446-373-LP26",
+        "titulo": "Licitación Pública Nº 5372026 “ADQUISICION DE CAMARAS DE SEGURIDAD BARRIO INGLES”.",
+        "organismo": "I MUNICIPALIDAD DE COQUIMBO",
+        "monto": 89427067,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-18T15:30:00"
+      },
+      {
+        "codigo": "958479-20-LP26",
+        "titulo": "Mantención y Mejoramiento de Sistemas Agua y PCI",
+        "organismo": "SERVICIO DE SALUD MAGALLANES",
+        "monto": 85000000,
+        "empresaMatch": "Aminorte",
+        "matchScore": 60,
+        "fechaCierre": "2026-12-14T20:00:00"
       }
     ],
     "modificados": [
-      {
-        "codigo": "2591-106-LR26",
-        "titulo": "REPOSICION OFICINA SRCEI POZO ALMONTE",
-        "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
-        "estadoAnterior": "Publicada",
-        "estadoNuevo": "Desierta (o art. 3 ó 9 Ley 19.886)",
-        "montoAnterior": 540454000,
-        "montoNuevo": 540454000,
-        "empresaMatch": "Aminorte"
-      },
       {
         "codigo": "621-856-LR26",
         "titulo": "GASA PARAFINADA 10 X 10 CM ESTERIL SOBRE 1000022989",
@@ -615,16 +605,6 @@
         "estadoNuevo": "Adjudicada",
         "montoAnterior": 519533632,
         "montoNuevo": 519533632,
-        "empresaMatch": "Aminorte"
-      },
-      {
-        "codigo": "621-822-LE26",
-        "titulo": "GASA ESTER NO TEJID 1X1CM DOBL PCUB VIA 1000022992",
-        "organismo": "CENTRAL DE ABASTECIMIENTO DEL SISTEMA NACIONAL DE SERVICIO DE SALUD",
-        "estadoAnterior": "Publicada",
-        "estadoNuevo": "Adjudicada",
-        "montoAnterior": 12411105,
-        "montoNuevo": 12411105,
         "empresaMatch": "Aminorte"
       },
       {
@@ -648,6 +628,16 @@
         "empresaMatch": "V-MOCCS"
       },
       {
+        "codigo": "937232-79-LR26",
+        "titulo": "SUMINISTRO DE AUDÍFONOS POR 36 MESES",
+        "organismo": "CENTRO DE REFERENCIA DE SALUD HOSPITAL PROVINCIA CORDILLERA",
+        "estadoAnterior": "Cerrada",
+        "estadoNuevo": "Revocada",
+        "montoAnterior": 0,
+        "montoNuevo": 0,
+        "empresaMatch": "Aminorte"
+      },
+      {
         "codigo": "2176-51-LP26",
         "titulo": "MANTENCION CLIMATIZACION TRIBUNALES REGION VALPARAISO",
         "organismo": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
@@ -656,6 +646,16 @@
         "montoAnterior": 0,
         "montoNuevo": 0,
         "empresaMatch": "Aminorte"
+      },
+      {
+        "codigo": "1057508-121-LP26",
+        "titulo": "CONVENIO SERVICIOS DE MUEBLERÍA DEL SERVICIO DE SALUD ÑUBLE",
+        "organismo": "SERVICIO DE SALUD NUBLE",
+        "estadoAnterior": "Publicada",
+        "estadoNuevo": "Adjudicada",
+        "montoAnterior": 0,
+        "montoNuevo": 0,
+        "empresaMatch": "V-MOCCS"
       }
     ],
     "cerrados": [
@@ -745,6 +745,14 @@
         "organismo": "I MUNICIPALIDAD DE VILLA ALEMANA",
         "estadoAnterior": "Publicada",
         "monto": 615600000,
+        "empresaMatch": "Aminorte"
+      },
+      {
+        "codigo": "2591-106-LR26",
+        "titulo": "REPOSICION OFICINA SRCEI POZO ALMONTE",
+        "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
+        "estadoAnterior": "Publicada",
+        "monto": 540454000,
         "empresaMatch": "Aminorte"
       },
       {
@@ -1130,18 +1138,10 @@
         "estadoAnterior": "Cerrada",
         "monto": 140000000,
         "empresaMatch": "Aminorte"
-      },
-      {
-        "codigo": "1057489-199-LP26",
-        "titulo": "Servicio de Mantención Preventiva Correctiva para el Sistema de Climatización y purificadores perteneciente a la Unidad de Hematología Intensiva UHI y otros servicios del Hospital del Salvador",
-        "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL DEL SALVADOR",
-        "estadoAnterior": "Adjudicada",
-        "monto": 139670000,
-        "empresaMatch": "Aminorte"
       }
     ]
   },
-  "tiempoEjecucionSegundos": 1613.0,
+  "tiempoEjecucionSegundos": 1691.4,
   "errores": [],
   "advertencias": []
 }
